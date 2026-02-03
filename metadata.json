@@ -1,0 +1,9 @@
+
+{
+  "name": "NxTGen Media - Agency Pro",
+  "description": "A high-performance digital marketing agency website with AI-driven strategy analysis and modern visual aesthetics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
